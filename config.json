@@ -1,0 +1,21 @@
+{
+  "chatbot_settings": {
+    "name": "Memo AI",
+    "version": "1.0.0",
+    "max_conversation_history": 100,
+    "response_delay": 0.5,
+    "save_conversations": true,
+    "log_file": "conversation_log.json"
+  },
+  "personality": {
+    "tone": "friendly",
+    "formality": "casual",
+    "helpfulness": "high"
+  },
+  "features": {
+    "context_memory": true,
+    "conversation_summary": true,
+    "file_saving": true,
+    "personalization": true
+  }
+}
